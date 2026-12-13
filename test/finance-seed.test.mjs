@@ -56,7 +56,13 @@ test("candidate lookup and AI-assisted synthesis keep explicit review state", ()
 });
 
 test("the static OCPF view adapts all state and county candidates without inventing missing metrics", () => {
-  const records = adaptOcpfFinanceDataset(ocpfDataset);
+  // Control the amounts independently of the monthly source refresh. These
+  // synthetic values exercise the adapter without publishing new source facts.
+  const fixture = structuredClone(ocpfDataset);
+  const fixtureCampbell = fixture.candidates.find((candidate) => candidate.candidateId === "andrea-campbell");
+  fixtureCampbell.totals.receipts.value = 123456.78;
+  fixtureCampbell.totals.disbursements.value = 123.45;
+  const records = adaptOcpfFinanceDataset(fixture);
 
   assert.equal(records.length, 18);
   assert.equal(records.every((record) => record.provider === "ocpf"), true);
@@ -64,7 +70,8 @@ test("the static OCPF view adapts all state and county candidates without invent
 
   const campbell = getFinanceRecord("andrea-campbell", records);
   assert.equal(campbell.externalIdentifiers.cpfId, "15931");
-  assert.equal(campbell.totals.receipts, 576755.15);
+  assert.equal(campbell.totals.receipts, 123456.78);
+  assert.equal(campbell.totals.disbursements, 123.45);
   assert.equal(campbell.totals.debtsOwed, null);
   assert.equal(campbell.receiptComposition.length, 0);
   assert.ok(campbell.limitations.some((limitation) => limitation.includes("does not expose debts")));
