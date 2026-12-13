@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:59:42Z'
+  updated_at: '2026-12-13T01:05:18Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -49,8 +49,8 @@ work:
     separately described.
   active_issue:
     provider: github
-    id: egohygiene/civics#1
-    url: https://github.com/egohygiene/civics/issues/1
+    id: egohygiene/.github#96
+    url: https://github.com/egohygiene/.github/issues/96
   next:
     kind: action
     id: confirm-source-integration-and-reconcile-remaining-acceptance
@@ -60,13 +60,13 @@ work:
     readiness: ready
     references:
     - https://github.com/egohygiene/civics/pull/10
-    - https://github.com/egohygiene/civics/issues/1
+    - https://github.com/egohygiene/.github/issues/96
     depends_on: []
 state:
   base:
     revision: bcd391f97b83eb24686ef888b83677932c152cf2
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:00:00Z'
+    verified_at: '2026-12-13T01:05:18Z'
   candidate:
     branch: automation/civic-data-46829038860
     revision: null
@@ -77,7 +77,7 @@ state:
     handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-13T00:00:00Z'
+    observed_at: '2026-12-13T01:05:18Z'
     default_branch_revision: bcd391f97b83eb24686ef888b83677932c152cf2
     issue_state: open
     pull_request_state: open
@@ -136,7 +136,7 @@ Integrate the bounded monthly civic snapshots with a finance adapter fixture tha
 
 ## State snapshot
 
-At 2026-12-13T00:00:00Z, verified main was bcd391f97b83eb24686ef888b83677932c152cf2. This existing PR is being reconciled with that main; the containing revision remains intentionally null. PR10 was observed open atb406635 and mainbcd391f. The current session explicitly authorizes merging all open PRs. This candidate preserves the original dataset bytes and adds only an adapter-test repair and this handoff.
+At 2026-12-13T01:05:18Z, verified main was bcd391f97b83eb24686ef888b83677932c152cf2. This existing PR is being reconciled with that main; the containing revision remains intentionally null. PR10 was observed open atb406635 and mainbcd391f. The current session explicitly authorizes merging all open PRs. This candidate preserves the original dataset bytes and adds only an adapter-test repair and this handoff.
 
 ## Completed and material changes
 
