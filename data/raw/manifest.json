@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "refresh",
+  "scope": {
+    "country": "US",
+    "state": "MA",
+    "electionCycle": 2026
+  },
+  "checkedAt": "2026-12-02T07:00:01.170Z",
+  "contentChangedAt": "2026-12-02T07:00:01.170Z",
+  "datasetHash": "sha256:83655d8a9401b77e821348cf4460ea73a0f11ba51730c824890038f0c9616025",
+  "providers": {
+    "openstates": {
+      "status": "ok",
+      "file": "openstates/ma-people.json",
+      "dataset": "current-state-legislators",
+      "recordCount": 203,
+      "contentHash": "sha256:406baf953cd3f7e5c63a851a912a0a58d8d276eb86d71d370ac9d3830d5e8ab5",
+      "checkedAt": "2026-12-02T07:00:01.170Z",
+      "contentChangedAt": "2026-12-02T07:00:01.170Z",
+      "sourceUpdatedAt": "2026-11-03T19:03:23.929273+00:00",
+      "requestsUsed": 7
+    },
+    "fec": {
+      "status": "ok",
+      "file": "fec/ma-federal-candidates-2026.json",
+      "dataset": "federal-candidates",
+      "recordCount": 59,
+      "contentHash": "sha256:fe4cd963bbf67eb77efafb64b614a638957dcf223c9095b4165153cc442d2828",
+      "checkedAt": "2026-12-02T07:00:01.170Z",
+      "contentChangedAt": "2026-12-02T07:00:01.170Z",
+      "sourceUpdatedAt": "2026-10-23T20:59:05",
+      "requestsUsed": 1
+    }
+  }
+}

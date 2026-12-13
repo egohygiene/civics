@@ -12,8 +12,8 @@
   "period": {
     "cycle": 2026,
     "startDate": "2026-01-01",
-    "endDate": "2026-07-31",
-    "asOf": "2026-07-31"
+    "endDate": "2026-11-30",
+    "asOf": "2026-11-30"
   },
   "candidates": [
     {
@@ -32,37 +32,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036466"
+        "reportId": "1051592"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 576755.15,
+          "value": 796050.29,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15931:report:1036466"
+            "ocpf:15931:report:1051592"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 556446.11,
+          "value": 814418.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15931:report:1036466"
+            "ocpf:15931:report:1051592"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 866409.45,
+          "value": 829692.72,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15931:report:1036466"
+            "ocpf:15931:report:1051592"
           ],
           "note": null
         },
@@ -112,7 +112,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -121,10 +121,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:15931:report:1036466",
+        "recordId": "ocpf:15931:report:1051592",
         "url": "https://api.ocpf.us/filer/payload/15931",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:8463ae62e0faf1ff895137aa07d88054176ed8ec3b1078d50b452c7330b661c1"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:202ce8dbcf909e75312a8e9a71309719ed8d761ed99b9bf79ee9c7ff5f6646d1"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -132,19 +132,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -173,37 +173,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036443"
+        "reportId": "1051142"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 229191.78,
+          "value": 323422.29,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13045:report:1036443"
+            "ocpf:13045:report:1051142"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 58879.87,
+          "value": 130581.35,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13045:report:1036443"
+            "ocpf:13045:report:1051142"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 594377.49,
+          "value": 616906.52,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13045:report:1036443"
+            "ocpf:13045:report:1051142"
           ],
           "note": null
         },
@@ -253,7 +253,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -262,10 +262,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:13045:report:1036443",
+        "recordId": "ocpf:13045:report:1051142",
         "url": "https://api.ocpf.us/filer/payload/13045",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:c11a48943f4393a9a985487429f3554aff23059d2d9b5443357689169f7e3cf7"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:93295e4a80b3e6f0fadaf747156a918a3f9fdeec5c6fb758b1757e6e34ca63c1"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -273,19 +273,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -314,37 +314,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036782"
+        "reportId": "1051160"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 1642055.8,
+          "value": 2502808.52,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19172:report:1036782"
+            "ocpf:19172:report:1051160"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 1725146.74,
+          "value": 3073364.86,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19172:report:1036782"
+            "ocpf:19172:report:1051160"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 526805.6,
+          "value": 39340.2,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19172:report:1036782"
+            "ocpf:19172:report:1051160"
           ],
           "note": null
         },
@@ -394,7 +394,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -403,10 +403,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:19172:report:1036782",
+        "recordId": "ocpf:19172:report:1051160",
         "url": "https://api.ocpf.us/filer/payload/19172",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:ca2784c6fe09ec6a18fd02fe723527bfa1e54a0dbe0234fc5fa2024085787b97"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:25f25ebe88b2f59d84deadf167f63c8ecf8e734d713f17484713d32ae53e1c13"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -414,19 +414,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -455,37 +455,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-11-30",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-11-30",
         "basis": "year_to_date",
-        "reportId": "1035732"
+        "reportId": "1054837"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 500,
+          "value": 16000,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17043:report:1035732"
+            "ocpf:17043:report:1054837"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 749,
+          "value": 3656.5,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17043:report:1035732"
+            "ocpf:17043:report:1054837"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 1572.21,
+          "value": 14164.71,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17043:report:1035732"
+            "ocpf:17043:report:1054837"
           ],
           "note": null
         },
@@ -535,7 +535,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-11-30",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -544,10 +544,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:17043:report:1035732",
+        "recordId": "ocpf:17043:report:1054837",
         "url": "https://api.ocpf.us/filer/payload/17043",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:d166b2d26817c54128f850ef1ff1e828adc777ff4c61df9d3bd90541e2a8ab7d"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:b93dda4e9ade23fb08d0468b79dc351388a5634ce221e25b124832435397f2f4"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -555,19 +555,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -596,37 +596,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1037843"
+        "reportId": "1052341"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 140961.73,
+          "value": 180622.78,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19422:report:1037843"
+            "ocpf:19422:report:1052341"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 159335.26,
+          "value": 260349.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19422:report:1037843"
+            "ocpf:19422:report:1052341"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 82403.88,
+          "value": 21051,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19422:report:1037843"
+            "ocpf:19422:report:1052341"
           ],
           "note": null
         },
@@ -676,7 +676,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -685,10 +685,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:19422:report:1037843",
+        "recordId": "ocpf:19422:report:1052341",
         "url": "https://api.ocpf.us/filer/payload/19422",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:c29a72c425ea92825bf2d0f914c9d85620b614b34f218394d108670ce8b8176b"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:273aa3bdba314e1120029b15e1e546ce1ca5093513488cfdb19e41f8469f25df"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -696,19 +696,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -737,37 +737,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036475"
+        "reportId": "1052571"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 154456.84,
+          "value": 270388.68,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:14385:report:1036475"
+            "ocpf:14385:report:1052571"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 69023.44,
+          "value": 589824.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:14385:report:1036475"
+            "ocpf:14385:report:1052571"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 455227.35,
+          "value": 50858.44,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:14385:report:1036475"
+            "ocpf:14385:report:1052571"
           ],
           "note": null
         },
@@ -817,7 +817,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -826,10 +826,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:14385:report:1036475",
+        "recordId": "ocpf:14385:report:1052571",
         "url": "https://api.ocpf.us/filer/payload/14385",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:0dfcf9dd32e471926156d75caacb7007445fa148af434f2bd6fbfbcbacd328c5"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:b9f89e2d2c95e50bc531126768ddc1ec73a167ab591c2a97e31b1f4335099081"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -837,19 +837,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -878,37 +878,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-11-30",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-11-30",
         "basis": "year_to_date",
-        "reportId": "1035399"
+        "reportId": "1054909"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 92454.36,
+          "value": 198057.03,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15465:report:1035399"
+            "ocpf:15465:report:1054909"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 13918.44,
+          "value": 36020.02,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15465:report:1035399"
+            "ocpf:15465:report:1054909"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 226089.89,
+          "value": 309656.3,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15465:report:1035399"
+            "ocpf:15465:report:1054909"
           ],
           "note": null
         },
@@ -958,7 +958,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-11-30",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -967,10 +967,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:15465:report:1035399",
+        "recordId": "ocpf:15465:report:1054909",
         "url": "https://api.ocpf.us/filer/payload/15465",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:6d48066799259dbdc111a4997e8d0b05a16bbd6a469980733286f035e4479adb"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:8fea4fa935ecbf778a745d6d2f60ef3c0585fd19fa0d170db3514350663d4644"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -978,19 +978,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1019,37 +1019,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1037645"
+        "reportId": "1052350"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 238956.88,
+          "value": 511644.7,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19582:report:1037645"
+            "ocpf:19582:report:1052350"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 188903.72,
+          "value": 461186.38,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19582:report:1037645"
+            "ocpf:19582:report:1052350"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 105200.78,
+          "value": 105605.94,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19582:report:1037645"
+            "ocpf:19582:report:1052350"
           ],
           "note": null
         },
@@ -1099,7 +1099,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1108,10 +1108,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:19582:report:1037645",
+        "recordId": "ocpf:19582:report:1052350",
         "url": "https://api.ocpf.us/filer/payload/19582",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:64a38564f5c0d774e1dfa1a6181a7824fab2bafc7e8699071f13237b6112654e"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:39d86921308e69798e2374a5df6bf3bdbc348d6dba7c481f695798de135ef40e"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1119,19 +1119,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1160,37 +1160,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1037863"
+        "reportId": "1052205"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 3627.7,
+          "value": 10342.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17614:report:1037863"
+            "ocpf:17614:report:1052205"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 1798.08,
+          "value": 8587.14,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17614:report:1037863"
+            "ocpf:17614:report:1052205"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 4498.69,
+          "value": 4424.12,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17614:report:1037863"
+            "ocpf:17614:report:1052205"
           ],
           "note": null
         },
@@ -1240,7 +1240,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1249,10 +1249,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:17614:report:1037863",
+        "recordId": "ocpf:17614:report:1052205",
         "url": "https://api.ocpf.us/filer/payload/17614",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:7d2d708d25b49a82121ea13408ce38dd2acda4970bd064df9538d9f04ae5c235"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:b6fac12393e80553110b6badfab3b558525874e178cc78f5d1734e725d6083be"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1260,19 +1260,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1301,37 +1301,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036763"
+        "reportId": "1051931"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 1154128.52,
+          "value": 1826352.85,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15268:report:1036763"
+            "ocpf:15268:report:1051931"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 187067.7,
+          "value": 2552989.1,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15268:report:1036763"
+            "ocpf:15268:report:1051931"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 2565791.79,
+          "value": 872094.72,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15268:report:1036763"
+            "ocpf:15268:report:1051931"
           ],
           "note": null
         },
@@ -1381,7 +1381,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1390,10 +1390,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:15268:report:1036763",
+        "recordId": "ocpf:15268:report:1051931",
         "url": "https://api.ocpf.us/filer/payload/15268",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:bfa3dfde64dbad3ece0837aa303526856b59ae1651694867c127e98489ad8190"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:9be5a6f89874386babadf964f0cb8136748272d8174e754ff9774a0f0d7c7c74"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1401,19 +1401,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1442,37 +1442,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-11-30",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-11-30",
         "basis": "year_to_date",
-        "reportId": "1035006"
+        "reportId": "1054423"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 155392.75,
+          "value": 203326.62,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15632:report:1035006"
+            "ocpf:15632:report:1054423"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 21428.29,
+          "value": 560509.64,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15632:report:1035006"
+            "ocpf:15632:report:1054423"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 770733.46,
+          "value": 279585.98,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15632:report:1035006"
+            "ocpf:15632:report:1054423"
           ],
           "note": null
         },
@@ -1522,7 +1522,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-11-30",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1531,10 +1531,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:15632:report:1035006",
+        "recordId": "ocpf:15632:report:1054423",
         "url": "https://api.ocpf.us/filer/payload/15632",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:787840a4847d5f0ed71612de0ec3a927d47caa60e7ed318069348c853d9d91b4"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:9008a92b60d112b599859c4078240e0b0020a4e22d1f103c2dfc04b59c3e6998"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1542,19 +1542,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1583,37 +1583,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036462"
+        "reportId": "1052569"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 3049534.44,
+          "value": 4679975.35,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15710:report:1036462"
+            "ocpf:15710:report:1052569"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 1071288.16,
+          "value": 8626175.63,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15710:report:1036462"
+            "ocpf:15710:report:1052569"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 6602136.91,
+          "value": 683646.78,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:15710:report:1036462"
+            "ocpf:15710:report:1052569"
           ],
           "note": null
         },
@@ -1663,7 +1663,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1672,10 +1672,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:15710:report:1036462",
+        "recordId": "ocpf:15710:report:1052569",
         "url": "https://api.ocpf.us/filer/payload/15710",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:5fc34356f8a4a214581be357aa3d8d1a7c40739f3f86fe46f023e3f5dfb64e0f"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:290f083854473a99910c2e7dffbbedec3bf0186637748f90d908ab43bf138e97"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1683,19 +1683,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1724,37 +1724,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036743"
+        "reportId": "1051152"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 10903005.07,
+          "value": 15926485.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19431:report:1036743"
+            "ocpf:19431:report:1051152"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 6476381.85,
+          "value": 18820007.69,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19431:report:1036743"
+            "ocpf:19431:report:1051152"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 8141164.26,
+          "value": 852467.23,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:19431:report:1036743"
+            "ocpf:19431:report:1051152"
           ],
           "note": null
         },
@@ -1804,7 +1804,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1813,10 +1813,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:19431:report:1036743",
+        "recordId": "ocpf:19431:report:1051152",
         "url": "https://api.ocpf.us/filer/payload/19431",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:760d9db185f7ec8c09052c6900958c77da1e5642cfaa0c2697c3276bb0151450"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:5865cb999c1846fe9a93227d39fdef7d6f63085255f6267ce2e50f539f15b460"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1824,19 +1824,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -1865,37 +1865,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1035109"
+        "reportId": "1051177"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 55891.31,
+          "value": 93769.81,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18059:report:1035109"
+            "ocpf:18059:report:1051177"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 51235.66,
+          "value": 89028.61,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18059:report:1035109"
+            "ocpf:18059:report:1051177"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 4655.65,
+          "value": 4741.2,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18059:report:1035109"
+            "ocpf:18059:report:1051177"
           ],
           "note": null
         },
@@ -1945,7 +1945,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -1954,10 +1954,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:18059:report:1035109",
+        "recordId": "ocpf:18059:report:1051177",
         "url": "https://api.ocpf.us/filer/payload/18059",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:546abea86372d94c089fe74e8789753c40b9a97ad4f66acc65e3ebd09f3696fb"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:ca14eed861431b0d88360c643dc0fc714e27e9aea12fd9dccc60377cb605b034"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -1965,19 +1965,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -2006,37 +2006,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1035588"
+        "reportId": "1051061"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 129709.26,
+          "value": 153569.81,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18168:report:1035588"
+            "ocpf:18168:report:1051061"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 154849.19,
+          "value": 173849.19,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18168:report:1035588"
+            "ocpf:18168:report:1051061"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 2870.79,
+          "value": 7731.34,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:18168:report:1035588"
+            "ocpf:18168:report:1051061"
           ],
           "note": null
         },
@@ -2086,7 +2086,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -2095,10 +2095,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:18168:report:1035588",
+        "recordId": "ocpf:18168:report:1051061",
         "url": "https://api.ocpf.us/filer/payload/18168",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:1029501435082340d2be0b60daf8dce9c0844543000119ede99343ab47bebffb"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:7d90eb889f0cd9482ed260556f737b2eef3b0c676593375935d01593f445a94e"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -2106,19 +2106,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -2147,11 +2147,11 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-11-30",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-11-30",
         "basis": "year_to_date",
-        "reportId": "1036282"
+        "reportId": "1054770"
       },
       "totals": {
         "receipts": {
@@ -2159,25 +2159,25 @@
           "value": 0,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13675:report:1036282"
+            "ocpf:13675:report:1054770"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 69.93,
+          "value": 109.89,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13675:report:1036282"
+            "ocpf:13675:report:1054770"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 1254.62,
+          "value": 1214.66,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:13675:report:1036282"
+            "ocpf:13675:report:1054770"
           ],
           "note": null
         },
@@ -2227,7 +2227,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-11-30",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -2236,10 +2236,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:13675:report:1036282",
+        "recordId": "ocpf:13675:report:1054770",
         "url": "https://api.ocpf.us/filer/payload/13675",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:4ce9259c3a30512cccb6bf994de2adc075dc5e57dfafe5289fde67492beb6b40"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:39c8ef7f8f674694c8ddf7d7ba558c20305c07458d7d5787c2114e10cd5cf27b"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -2247,19 +2247,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -2288,37 +2288,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1035374"
+        "reportId": "1050974"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 5188.6,
+          "value": 15978.29,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17269:report:1035374"
+            "ocpf:17269:report:1050974"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 3926.5,
+          "value": 19357.63,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17269:report:1035374"
+            "ocpf:17269:report:1050974"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 4949.29,
+          "value": 307.85,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:17269:report:1035374"
+            "ocpf:17269:report:1050974"
           ],
           "note": null
         },
@@ -2368,7 +2368,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -2377,10 +2377,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:17269:report:1035374",
+        "recordId": "ocpf:17269:report:1050974",
         "url": "https://api.ocpf.us/filer/payload/17269",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:e5bf5c89a956f227d2cfee75a104d31ffbcb24ef62ba0d048107b3e6515f2b6e"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:410244d706b3a3440f99d97a3236be4fa2a737e43c736504b3f533135860af74"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -2388,19 +2388,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -2429,37 +2429,37 @@
       },
       "period": {
         "startDate": "2026-01-01",
-        "endDate": "2026-07-31",
+        "endDate": "2026-10-31",
         "cycle": 2026,
-        "asOf": "2026-07-31",
+        "asOf": "2026-10-31",
         "basis": "year_to_date",
-        "reportId": "1036831"
+        "reportId": "1052691"
       },
       "totals": {
         "receipts": {
           "status": "known",
-          "value": 131312.1,
+          "value": 225381.15,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:10176:report:1036831"
+            "ocpf:10176:report:1052691"
           ],
           "note": null
         },
         "disbursements": {
           "status": "known",
-          "value": 51099.16,
+          "value": 54533.98,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:10176:report:1036831"
+            "ocpf:10176:report:1052691"
           ],
           "note": null
         },
         "cashOnHand": {
           "status": "known",
-          "value": 2028436,
+          "value": 2119570.23,
           "currency": "USD",
           "sourceRecordRefs": [
-            "ocpf:10176:report:1036831"
+            "ocpf:10176:report:1052691"
           ],
           "note": null
         },
@@ -2509,7 +2509,7 @@
       "comparability": {
         "status": "limited",
         "basis": "OCPF filer-specific year-to-date summary; compare only records with matching periods and account rules.",
-        "key": "ocpf:ytd:2026-01-01:2026-07-31",
+        "key": "ocpf:ytd:2026-01-01:2026-10-31",
         "caveats": [
           "Year-to-date totals are not lifetime or full election-cycle totals.",
           "Candidates may use different OCPF account types and reporting schedules.",
@@ -2518,10 +2518,10 @@
       },
       "source": {
         "sourceId": "source:ocpf-public-api",
-        "recordId": "ocpf:10176:report:1036831",
+        "recordId": "ocpf:10176:report:1052691",
         "url": "https://api.ocpf.us/filer/payload/10176",
-        "retrievedAt": "2026-08-24T13:30:00.000Z",
-        "contentHash": "sha256:8278a7a048bebb4d87c6924e6b4e515ee5440ce2c3045a82aef36955f22977e1"
+        "retrievedAt": "2026-12-02T07:01:28.359Z",
+        "contentHash": "sha256:3aec25b8a8105f741c1f9fd96d63ed2d831bf7981e99107fd5e7329d756ba0ad"
       },
       "provenance": {
         "method": "deterministic_derivation",
@@ -2529,19 +2529,19 @@
           "source:ocpf-public-api"
         ],
         "evidenceIds": [],
-        "producedAt": "2026-08-24T13:30:00.000Z",
+        "producedAt": "2026-12-02T07:01:28.359Z",
         "generator": {
           "kind": "script",
           "name": "scripts/materialize-finance-data.mjs",
           "version": "1.0.0"
         },
-        "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+        "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
       },
       "freshness": {
         "status": "current",
-        "checkedAt": "2026-08-24T13:30:00.000Z",
-        "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-        "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+        "checkedAt": "2026-12-02T07:01:28.359Z",
+        "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+        "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
         "validThrough": null
       },
       "review": {
@@ -2565,29 +2565,29 @@
     "sourceId": "source:ocpf-public-api",
     "recordId": "massachusetts-candidate-finance-ytd",
     "url": "https://api.ocpf.us/developers/guide",
-    "retrievedAt": "2026-08-24T13:30:00.000Z",
-    "contentHash": "sha256:dcce7b1c9efb8fcfc48de0e38c0e69b3ee1d2d24d156bf481b3f09ab50e61efc"
+    "retrievedAt": "2026-12-02T07:01:28.359Z",
+    "contentHash": "sha256:403bc464184321ddbfa5f4dd4e1039c28def38029dc6e1dd8ea106ac6f891f86"
   },
-  "contentHash": "sha256:d2fcf9f1759179bac95c740af3f5fd9a0d53e0901c4d315d89e336f3b517b65a",
+  "contentHash": "sha256:7c28148151629230a43c1327d3bb42d441b8793ef33b30b00217410bea49dff0",
   "provenance": {
     "method": "deterministic_derivation",
     "sourceIds": [
       "source:ocpf-public-api"
     ],
     "evidenceIds": [],
-    "producedAt": "2026-08-24T13:30:00.000Z",
+    "producedAt": "2026-12-02T07:01:28.359Z",
     "generator": {
       "kind": "script",
       "name": "scripts/materialize-finance-data.mjs",
       "version": "1.0.0"
     },
-    "codeRevision": "a72b34cfab9fdac4a90a6ce8e0872eea1a9cf91c"
+    "codeRevision": "bcd391f97b83eb24686ef888b83677932c152cf2"
   },
   "freshness": {
     "status": "current",
-    "checkedAt": "2026-08-24T13:30:00.000Z",
-    "sourceChangedAt": "2026-08-24T13:30:00.000Z",
-    "dataUpdatedAt": "2026-08-24T13:30:00.000Z",
+    "checkedAt": "2026-12-02T07:01:28.359Z",
+    "sourceChangedAt": "2026-12-02T07:01:28.359Z",
+    "dataUpdatedAt": "2026-12-02T07:01:28.359Z",
     "validThrough": null
   },
   "review": {
